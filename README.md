@@ -4,8 +4,7 @@ I’m a  Data Science student, currently building strong fundamentals in **Pytho
 
 ## What I’m working on
 - Python for data analysis (Pandas, NumPy)
-- SQL practice (joins, aggregations)
-- Weekly projects: EDA → insights → simple baseline models
+- SQL
 
 ## Portfolio
 - Kaggle: <https://www.kaggle.com/siddharthsingh431>
