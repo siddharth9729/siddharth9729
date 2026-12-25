@@ -1,39 +1,22 @@
 # Siddharth Singh
 
-📊 Data Science Student | 📍 Building from fundamentals up
+Data science student, currently strengthening Python, SQL and statistics through hands-on analysis projects.
 
-Focused on developing a solid foundation in data science through hands-on projects. Currently strengthening core skills in Python, SQL, and Statistics.
+## Skills
 
----
+- Python: Pandas, NumPy, Matplotlib, Seaborn
+- SQL
+- Statistics, EDA, data cleaning
+- Excel, Power BI
 
-## 🛠 Skills
+## Projects
 
-| Area | Tools & Technologies |
-|------|----------------------|
-| Languages | Python, SQL |
-| Libraries | Pandas, NumPy |
-| Analytics | Statistics, EDA, Data Cleaning |
-| Other | Excel, Data Visualization |
+- [Global Water Pollution and Infant Mortality Analysis](https://github.com/siddharth9729/water-pollution-infant-mortality) - Capstone EDA on water quality and infant mortality across 3,000 regions, presented with Power BI
+- [Data Analysis Mini Projects](https://github.com/siddharth9729/data-analysis-mini-projects) - EDA notebooks on Zomato, Netflix, Sleep Health and IPL datasets
 
----
+## Links
 
-## 🔨 Currently Working On
+- Kaggle: [kaggle.com/siddharthsingh431](https://www.kaggle.com/siddharthsingh431)
+- LinkedIn: [linkedin.com/in/siddharthsinghworkk](https://www.linkedin.com/in/siddharthsinghworkk)
 
-- Data analysis with **Pandas & NumPy**
-- Strengthening **SQL** query skills
-- Building a project portfolio on **Kaggle**
-
----
-
-## 📁 Portfolio & Links
-
-- 🏆 **Kaggle** → [kaggle.com/siddharthsingh431](https://www.kaggle.com/siddharthsingh431)
-- 💼 **LinkedIn** → [linkedin.com/in/siddharthsinghworkk](https://www.linkedin.com/in/siddharthsinghworkk)
-
----
-
-## 📌 About
-
-I'm an early-stage data science learner focused on building real skills over collecting certificates. My goal is to develop genuine competence in data wrangling, analysis, and storytelling with data.
-
-> *Open to entry-level opportunities and internships in data analysis / data science.*
+Currently looking for entry-level data analysis / data science internships and roles.
