@@ -16,6 +16,7 @@ Data science student, currently strengthening Python, SQL and statistics through
 
 ## Links
 
+- Portfolio: [siddharth9729.github.io](https://siddharth9729.github.io/)
 - Kaggle: [kaggle.com/siddharthsingh431](https://www.kaggle.com/siddharthsingh431)
 - LinkedIn: [linkedin.com/in/siddharthsinghworkk](https://www.linkedin.com/in/siddharthsinghworkk)
 
